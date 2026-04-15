@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Browser profile (contains session cookies)
+browser_profile/
+
+# Saved auth state
+auth_state.json
+
+# Debug screenshots
+*.png
